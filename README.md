@@ -431,6 +431,10 @@ Test Results (31/31 Passing - 100%):
 
 ---
 
-## 📄 License
+License
 
-This project is released under the **MIT License**. Feel free to use, modify, and reference this project for personal portfolios, academic demonstrations, and interview showcases.
+This project is distributed under the MIT License.
+
+You are free to use, modify, distribute, and reference this project for personal portfolios, academic demonstrations, and professional interview showcases, subject to the terms and conditions of the MIT License.
+
+See the LICENSE file for complete licensing details.
